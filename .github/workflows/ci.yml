@@ -1,3 +1,6 @@
+
+# Automate model training and artifact storage
+
 name: CI - Train and Save the model
 
 on:
@@ -39,5 +42,9 @@ jobs:
         with:
           name: ml-artifacts-${{ matrix.python }}-${{ github.run_id }}
           path: artifacts
+
+
+
+
 
 
